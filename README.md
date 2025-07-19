@@ -2,10 +2,10 @@
 
 
 - 👋 Hi, I’m @chenweihan02
-- 👀 I’m interested in Software development & SLAM
-- 🌱 I’m currently learning Java
+- 👀 I’m interested in Software development
+- 🌱 I’m currently learning C、Python
 - 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me 1034558980@qq.com
+- 📫 How to reach me
 
 <!---
 chenweihan02/chenweihan02 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
